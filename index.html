@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ham's Portfolio | หน้าแรก</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* เสริมปุ่ม/ฮีโร่เล็กน้อย (ปลอดภัยกับ style.css เดิม) */
+    .hero {
+      text-align: center;
+      padding: 64px 16px 40px;
+      background: linear-gradient(180deg,#eaf4ff 0%, #f5f7fa 60%);
+    }
+    .hero h1 { margin: 0 0 10px; }
+    .hero p { max-width: 760px; margin: 0 auto 22px; line-height: 1.8; }
+    .cta {
+      display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center;
+    }
+    .btn {
+      display:inline-block; padding:12px 18px; border-radius:10px;
+      background:#0077b6; color:#fff; text-decoration:none; font-weight:600;
+    }
+    .btn:hover { opacity:.9; }
+    .btn.outline {
+      background:transparent; color:#0077b6; border:2px solid #0077b6;
+    }
+    nav ul li a.active { text-decoration: underline; }
+    .quick-cards{
+      max-width: 1100px; margin: 24px auto 40px; padding: 0 16px;
+      display:grid; gap:18px; grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    }
+    .card{ background:#fff; border-radius:12px; padding:18px; box-shadow:0 2px 14px rgba(0,0,0,.08); }
+    .card h3{ margin-top:4px; }
+    .card p{ margin:8px 0 14px; }
+    .card a{ font-weight:600; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Welcome to My Website</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">หน้าแรก</a></li>
+        <li><a href="about.html">เกี่ยวกับฉัน</a></li>
+        <li><a href="portfolio.html">ผลงาน</a></li>
+        <!-- หากทำหน้า contact.html ภายหลัง ค่อยปลดคอมเมนต์ -->
+        <!-- <li><a href="contact.html">ติดต่อ</a></li> -->
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>สวัสดีครับ ผม ณิชณภัทร 👋</h1>
+    <p>
+      นักศึกษาสาย ITI ที่หลงใหลการทำเว็บ การออกแบบระบบ และการพัฒนาซอฟต์แวร์
+      เว็บไซต์นี้เป็นพอร์ตโฟลิโอรวมตัวตนและผลงานของผม
+    </p>
+    
+  </section>
+
+  <section id="about" class="section">
+    <h2>เกี่ยวกับฉัน (สรุป)</h2>
+    <p style="max-width:800px;margin:0 auto;line-height:1.8;">
+      ผมชื่อ <strong>ณิชณภัทร เพ็ชอินทร</strong> หรือ “Ham” สนใจ Front-end, Database และ AI
+      เป้าหมายคือพัฒนาทักษะอย่างต่อเนื่องและสร้างงานที่มีประโยชน์ต่อผู้คน
+    </p>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>ทักษะ</h2>
+    <ul style="max-width:720px;margin:0 auto;line-height:1.9;text-align:left;">
+      <li>HTML / CSS / JavaScript</li>
+      <li>C++ / SQL / PHP</li>
+      <li>Database Design (ER Diagram, Normalization)</li>
+      <li>UI/UX เบื้องต้น & ทำพอร์ตโฟลิโอ</li>
+    </ul>
+  </section>
+
+  <section id="highlights" class="section">
+    <h2>ไฮไลต์ผลงาน</h2>
+    <div class="quick-cards">
+      <div class="card">
+        <h3>Termpao Game Shop</h3>
+        <p>เว็บร้านอุปกรณ์เกมด้วย Bootstrap + PHP + MySQL พร้อมระบบตะกร้า</p>
+        <a href="portfolio.html">ดูรายละเอียด &rarr;</a>
+      </div>
+      <div class="card">
+        <h3>Student Management (C++)</h3>
+        <p>จัดการข้อมูลนักศึกษา เพิ่ม/ค้นหา/บันทึกไฟล์ ด้วย C++ & File I/O</p>
+        <a href="portfolio.html#cpp">ไปยังหมวด C++ &rarr;</a>
+      </div>
+      <div class="card">
+        <h3>Football DB (ERD + SQL)</h3>
+        <p>ออกแบบฐานข้อมูล สาธิต 1NF→3NF พร้อมสคริปต์ SQL</p>
+        <a href="portfolio.html#db">ไปยังหมวด Database &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Ham | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio | Ham</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="about.html">เกี่ยวกับฉัน</a></li>
+        <li><a href="portfolio.html" class="active">ผลงาน</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>ผลงานของฉัน</h2>
+    <p style="max-width:720px;margin:8px auto 24px;line-height:1.8;">
+      รวมโปรเจ็กต์เด่นที่เคยทำระหว่างเรียนและทดลองพัฒนาด้วยตัวเอง
+      (Web, C++, Database, UI/Design)
+    </p>
+
+   
+    <div class="portfolio-filter">
+      <a href="#all">ทั้งหมด</a>
+      <a href="#web">Web</a>
+      <a href="#cpp">C++</a>
+      <a href="#db">Database</a>
+      <a href="#design">Design</a>
+    </div>
+
+    <h3 id="all" class="portfolio-heading">ทั้งหมด</h3>
+    <div class="grid">
+      
+      <article class="card">
+        <img src="images/termpao-thumb.jpg" alt="Termpao Game Shop" />
+        <div class="card-body">
+          <h4>Termpao Game Shop (Web)</h4>
+          <p>เว็บร้านขายอุปกรณ์เกม ใช้ Bootstrap + PHP + MySQL และระบบตะกร้าสินค้า</p>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li><li>Bootstrap</li><li>PHP</li><li>MySQL</li>
+          </ul>
+          </div>
+      </article>
+
+     
+      <article class="card">
+        <img src="images/student-mgr.jpg" alt="Student Management System" />
+        <div class="card-body">
+          <h4>Student Management System (C++)</h4>
+          <p>โปรแกรมจัดการข้อมูลนักศึกษา (เพิ่ม/ค้นหา/บันทึกไฟล์) ด้วย C++ &amp; File I/O</p>
+          <ul class="tags">
+            <li>C++</li><li>OOP</li><li>File I/O</li>
+          </ul>
+        </div>
+      </article>
+
+     
+      <article class="card">
+        <img src="images/football-db.jpg" alt="Football DB" />
+        <div class="card-body">
+          <h4>Football Database (ERD + SQL)</h4>
+          <p>ออกแบบ ER Diagram, ทำ Normalization และเขียน SQL Query สำหรับเกมฟุตบอล</p>
+          <ul class="tags">
+            <li>ERD</li><li>SQL</li><li>Normalization</li>
+          </ul>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/ui-mock.jpg" alt="UI Landing Page Design" />
+        <div class="card-body">
+          <h4>UI Landing Page (Design)</h4>
+          <p>ออกแบบหน้า Landing Page โทนฟ้า-มินิมอล พร้อมระบบ Grid และองค์ประกอบ UI</p>
+          <ul class="tags">
+            <li>Figma</li><li>UI/UX</li><li>Wireframe</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+  
+    <h3 id="web" class="portfolio-heading">Web</h3>
+    <div class="grid">
+      <article class="card">
+        <img src="images/portfolio-web.jpg" alt="Personal Portfolio Site" />
+        <div class="card-body">
+          <h4>Personal Portfolio Site</h4>
+          <p>เว็บไซต์พอร์ตโฟลิโอ HTML + CSS โฟกัสความเร็วและการอ่านง่าย</p>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+  
+    <h3 id="cpp" class="portfolio-heading">C++</h3>
+    <div class="grid">
+      <article class="card">
+        <img src="images/cpp-grade.jpg" alt="C++ Grade Calculator" />
+        <div class="card-body">
+          <h4>Grade Calculator (C++)</h4>
+          <p>โปรแกรมคำนวณเกรดด้วยเมนูเลือก แสดงผลสรุป และบันทึกไฟล์</p>
+          <ul class="tags">
+            <li>C++</li><li>Procedural</li>
+          </ul>
+          
+        </div>
+      </article>
+    </div>
+
+   
+    <h3 id="db" class="portfolio-heading">Database</h3>
+    <div class="grid">
+      <article class="card">
+        <img src="images/db-normalize.jpg" alt="Normalization Workshop" />
+        <div class="card-body">
+          <h4>Normalization Workshop</h4>
+          <p>สาธิต 1NF → 2NF → 3NF พร้อมตัวอย่างตารางและเหตุผลการแยกตาราง</p>
+          <ul class="tags">
+            <li>Database</li><li>3NF</li>
+          </ul>
+          
+        </div>
+      </article>
+    </div>
+
+    <!-- หมวด: Design -->
+    <h3 id="design" class="portfolio-heading">Design</h3>
+    <div class="grid">
+      <article class="card">
+        <img src="images/logo-termpao.jpg" alt="Termpao Logo Set" />
+        <div class="card-body">
+          <h4>Termpao Logo Set</h4>
+          <p>ออกแบบโลโก้หลายแนว (Minimal / Gamer / Graffiti) สำหรับแบรนด์เกม</p>
+          <ul class="tags">
+            <li>Logo</li><li>Branding</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Ham | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
